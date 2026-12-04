@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JRE 備試進度：21 日清單、學習熱力圖、測驗及模擬試紀錄、收藏、成就、每週目標與資料備份。">
+  <title>我的進度 · JRE 備試室</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261204">
+  <script>try{var s=JSON.parse(localStorage.getItem("jre2026.state.v1")||"{}");if(s.theme==="dark"||(!s.theme&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+</head>
+<body data-page="progress">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <div id="site-shell"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow eyebrow--light">Your progress</span>
+        <h1>唔需要完美，<br>只需要見到自己行緊。</h1>
+        <p class="lede">所有進度只儲存在你的瀏覽器，不會上傳。這裡記錄你的清單、測驗、模擬試、詞卡及學習時間；考試前記得匯出備份。</p>
+        <div class="meta-row">
+          <span class="chip">本地儲存</span>
+          <span class="chip">可匯出 JSON</span>
+          <span class="chip">21 日清單</span>
+          <span class="chip">成就系統</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="grid" style="grid-template-columns:auto 1fr;gap:28px;align-items:center;margin-bottom:26px">
+          <div class="ring" data-overall-ring style="--p:0"><div class="ring__inner"><b data-overall-pct>0%</b><span>Overall</span></div></div>
+          <div>
+            <span class="eyebrow">Dashboard</span>
+            <h2 style="margin-bottom:8px" data-progress-greeting>你的備試儀表板</h2>
+            <p class="muted" style="margin:0" data-progress-advice>正在讀取進度…</p>
+          </div>
+        </div>
+
+        <div class="grid grid-4">
+          <div class="card"><span class="tag">Streak</span><div style="font-family:var(--serif);font-size:2.3rem;line-height:1.1" data-stat-streak>0</div><p class="small muted" style="margin:2px 0 0">日連續備試</p></div>
+          <div class="card"><span class="tag">Checklist</span><div style="font-family:var(--serif);font-size:2.3rem;line-height:1.1"><span data-stat-check>0</span><span class="muted" style="font-size:1rem"> / 21</span></div><p class="small muted" style="margin:2px 0 0">21 日清單完成</p></div>
+          <div class="card"><span class="tag">Mocks</span><div style="font-family:var(--serif);font-size:2.3rem;line-height:1.1" data-stat-mocks>0</div><p class="small muted" style="margin:2px 0 0">次模擬試</p></div>
+          <div class="card"><span class="tag">Quiz best</span><div style="font-family:var(--serif);font-size:2.3rem;line-height:1.1" data-stat-quiz>—</div><p class="small muted" style="margin:2px 0 0">語文快測最高分</p></div>
+        </div>
+
+        <div class="card card--lg" style="margin-top:22px">
+          <div class="row row--between" style="margin-bottom:14px"><div><span class="tag">Last 42 days</span><h3 style="margin:4px 0 0;font-size:1.2rem">學習熱力圖</h3></div><div class="heat-legend"><span>少</span><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i><span>多</span></div></div>
+          <div class="heatmap" data-heatmap></div>
+          <p class="small muted" style="margin:10px 0 0">每格代表一日，顏色越深代表當日學習時間越長。少於 15 分鐘為淺色，60 分鐘以上為最深。</p>
+        </div>
+
+        <div class="grid grid-2" style="margin-top:22px">
+          <div class="card">
+            <span class="tag">This week</span>
+            <h3 class="card-title" style="margin-top:6px">每週目標</h3>
+            <div class="field"><label>模擬試：<b data-goal-label="mocks">2</b> 次</label><input type="range" min="0" max="5" step="1" data-goal="mocks" value="2" aria-label="每週模擬試目標次數" style="width:100%;accent-color:var(--accent)"><div class="progress-line" style="margin-top:6px"><span data-goal-bar="mocks" style="width:0%"></span></div></div>
+            <div class="field"><label>語文測驗：<b data-goal-label="drills">8</b> 次</label><input type="range" min="0" max="20" step="1" data-goal="drills" value="8" aria-label="每週語文測驗目標次數" style="width:100%;accent-color:var(--accent)"><div class="progress-line" style="margin-top:6px"><span data-goal-bar="drills" style="width:0%"></span></div></div>
+            <div class="field"><label>學習時間：<b data-goal-label="minutes">600</b> 分鐘</label><input type="range" min="0" max="1200" step="30" data-goal="minutes" value="600" aria-label="每週學習時間目標分鐘" style="width:100%;accent-color:var(--accent)"><div class="progress-line" style="margin-top:6px"><span data-goal-bar="minutes" style="width:0%"></span></div></div>
+            <p class="small muted" style="margin:0">目標是方向，不是壓力。達不到也不用清零重來。</p>
+          </div>
+          <div class="card">
+            <span class="tag">Recent activity</span>
+            <h3 class="card-title" style="margin-top:6px">最近學習紀錄</h3>
+            <div data-activity-list><p class="small muted">未有活動紀錄。</p></div>
+          </div>
+        </div>
+
+        <section id="checklist" style="margin-top:56px">
+          <div class="section-head">
+            <div><span class="eyebrow">21-day plan</span><h2>21 日備試清單。</h2><p>建議日期會根據考試日自動計算。你可以按自己的節奏調整，但不要連續三日不做。</p></div>
+            <span class="chip chip--jade" data-checklist-chip>0 / 21</span>
+          </div>
+          <div class="card" data-checklist></div>
+        </section>
+
+        <section style="margin-top:56px">
+          <div class="section-head"><div><span class="eyebrow">History</span><h2>測驗與模擬試紀錄。</h2><p>只看趨勢，不要被單次分數綁住。重點是下一次要改什麼。</p></div></div>
+          <div class="grid grid-2">
+            <div class="card">
+              <div class="row row--between"><span class="tag">Quiz history</span><span class="chip" data-quiz-count>0 次</span></div>
+              <div data-quiz-history style="margin-top:10px"><p class="small muted">未有測驗紀錄。</p></div>
+            </div>
+            <div class="card">
+              <div class="row row--between"><span class="tag">Mock history</span><span class="chip" data-mock-count>0 次</span></div>
+              <div data-mock-history style="margin-top:10px"><p class="small muted">未有模擬試紀錄。</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section style="margin-top:56px">
+          <div class="section-head"><div><span class="eyebrow">Saved</span><h2>收藏與完成題目。</h2><p>收藏你覺得值得重做的題目；完成標記幫你避免重複練習。</p></div><a class="link-arrow" href="practice.html">去題庫 <svg class="ic"><use href="#i-arrowRight"></use></svg></a></div>
+          <div class="grid grid-2">
+            <div class="card"><div class="row row--between"><span class="tag">Bookmarks</span><span class="chip" data-bookmark-count>0</span></div><div data-bookmark-list style="margin-top:10px"><p class="small muted">未有收藏。在題庫點擊書籤圖示即可收藏。</p></div></div>
+            <div class="card"><div class="row row--between"><span class="tag">Completed prompts</span><span class="chip" data-completed-count>0</span></div><div data-completed-list style="margin-top:10px"><p class="small muted">未標記任何題目為完成。</p></div></div>
+          </div>
+        </section>
+
+        <section id="achievements" style="margin-top:56px">
+          <div class="section-head"><div><span class="eyebrow">Milestones</span><h2>成就。</h2><p>不是遊戲化噱頭，而是提醒你「已經走了多遠」。</p></div></div>
+          <div class="grid grid-3" data-achievements></div>
+        </section>
+
+        <section style="margin-top:56px">
+          <div class="section-head"><div><span class="eyebrow">Data</span><h2>資料管理。</h2><p>進度儲存在此瀏覽器。換裝置、清除瀏覽器資料或想備份時，請匯出 JSON。</p></div></div>
+          <div class="card">
+            <div class="row">
+              <button class="btn btn--accent" data-export-progress><svg class="ic"><use href="#i-download"></use></svg>匯出進度 JSON</button>
+              <label class="btn btn--ghost" style="margin:0;cursor:pointer"><svg class="ic"><use href="#i-upload"></use></svg>匯入進度<input type="file" accept="application/json" data-import-progress style="display:none"></label>
+              <button class="btn btn--ghost" data-print><svg class="ic"><use href="#i-printer"></use></svg>列印本頁</button>
+              <button class="btn btn--ghost" style="color:var(--danger);border-color:var(--danger)" data-reset-progress>清除所有進度</button>
+            </div>
+            <p class="small muted" style="margin:12px 0 0">匯入會覆蓋目前進度。清除後不能復原，請先匯出備份。</p>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/data.js?v=20261204"></script>
+  <script src="assets/js/questions.js?v=20261204"></script>
+  <script src="assets/js/app.js?v=20261204"></script>
+  <script src="assets/js/progress-page.js?v=20261204"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JRE 三小時模擬考試：全卷、英文單卷、中文單卷及衝刺模式；計時、字數、自動儲存、自評及紀錄。">
+  <title>模擬考試 · JRE 備試室</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261204">
+  <script>try{var s=JSON.parse(localStorage.getItem("jre2026.state.v1")||"{}");if(s.theme==="dark"||(!s.theme&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+</head>
+<body data-page="mock">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <div id="site-shell"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow eyebrow--light">Mock exam room</span>
+        <h1>三小時，只有你、<br>兩題，和一個計時器。</h1>
+        <p class="lede">模擬試的價值不在分數，而在暴露你的時間管理、取捨和收筆能力。選一個模式，關掉通知，按真實考試的節奏做一次。</p>
+        <div class="meta-row">
+          <span class="chip">全卷 180 分鐘</span>
+          <span class="chip">6 套原創模擬卷</span>
+          <span class="chip">自動儲存草稿</span>
+          <span class="chip">可自評及匯出</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap mock-setup">
+        <div class="grid mock-layout">
+          <div>
+            <div class="card card--lg">
+              <span class="step tag">Step 01</span>
+              <h2 style="margin:6px 0 6px;font-size:1.6rem">揀一個模式</h2>
+              <p class="small muted">第一次做，建議先做單卷；考前兩星期，至少做一次全卷。</p>
+              <div class="mode-grid" data-mode-grid>
+                <button class="mode-card is-active" data-mode="full">
+                  <b>全卷實戰</b><span>180 分鐘 · 中英各一題</span>
+                </button>
+                <button class="mode-card" data-mode="en">
+                  <b>英文單卷</b><span>100 分鐘 · 個案分析</span>
+                </button>
+                <button class="mode-card" data-mode="zh">
+                  <b>中文單卷</b><span>80 分鐘 · 政策論述</span>
+                </button>
+                <button class="mode-card" data-mode="sprint">
+                  <b>30 分鐘衝刺</b><span>只寫大綱＋主題句</span>
+                </button>
+              </div>
+
+              <span class="step tag" style="display:block;margin-top:28px">Step 02</span>
+              <h2 style="margin:6px 0 6px;font-size:1.6rem">揀一份試卷</h2>
+              <p class="small muted">六套試卷各自配對一個英文個案及一條中文政策題。全部為原創模擬題。</p>
+              <div data-custom-banner></div>
+              <div class="grid grid-2" data-set-list style="gap:10px;margin-top:14px"></div>
+
+              <div class="callout callout--warn" style="margin-top:20px">
+                <span class="callout__label">真實考試提醒</span>
+                正式 JRE 沒有暫停、沒有搜尋、沒有字數自動提示。這個模擬器提供草稿儲存及字數顯示，是為了練習；考試當日不會有這些輔助。
+              </div>
+
+              <div class="row" style="margin-top:22px">
+                <button class="btn btn--accent btn--lg" data-start-exam><svg class="ic"><use href="#i-play"></use></svg>開始計時</button>
+                <button class="btn btn--ghost" data-clear-drafts>清除所有草稿</button>
+              </div>
+              <p class="small muted" data-start-note style="margin:10px 0 0"></p>
+            </div>
+          </div>
+
+          <aside>
+            <div class="card" data-summary>
+              <span class="tag">Your setup</span>
+              <h3 class="card-title" style="margin-top:6px">未選擇試卷</h3>
+              <p class="small muted">揀模式及試卷後，這裡會顯示你的設定。</p>
+            </div>
+            <div class="card" style="margin-top:12px;background:var(--navy);color:#f2ebdd;border-color:transparent">
+              <span class="tag" style="color:#e8a58f">Exam rules</span>
+              <h3 style="color:#fbf4e6;margin-top:6px">開始之後</h3>
+              <ul class="arrow-list" style="color:#c3cdd2">
+                <li style="border-color:rgba(255,255,255,.12)">計時器不會暫停。</li>
+                <li style="border-color:rgba(255,255,255,.12)">每 5 秒自動儲存草稿。</li>
+                <li style="border-color:rgba(255,255,255,.12)">最後 10 分鐘及 5 分鐘提示。</li>
+                <li style="border-color:rgba(255,255,255,.12)">時間到自動交卷。</li>
+              </ul>
+            </div>
+            <div class="card" style="margin-top:12px">
+              <div class="row row--between"><span class="tag">Recent attempts</span><a class="link-arrow" href="progress.html" style="font-size:11px">全部</a></div>
+              <div data-mock-history style="margin-top:8px"><p class="small muted">未有紀錄。完成第一次模擬試後，會顯示在這裡。</p></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ EXAM MODE ============ -->
+  <div class="exam-mode" id="examMode" role="dialog" aria-modal="true" aria-label="模擬考試進行中">
+    <div class="exam-bar">
+      <div class="exam-bar__title" data-exam-title>JRE 模擬考試</div>
+      <span class="chip" data-exam-set style="background:rgba(255,255,255,.1);border-color:transparent;color:#e7e0d2">—</span>
+      <div class="exam-bar__spacer"></div>
+      <div class="exam-timer" data-timer><svg class="ic"><use href="#i-clock"></use></svg><span data-timer-text>03:00:00</span></div>
+      <button class="btn btn--light btn--sm" data-submit-exam>交卷</button>
+      <button class="btn btn--ghost btn--sm" style="color:#e7e0d2;border-color:rgba(255,255,255,.3)" data-exit-exam>離開</button>
+    </div>
+    <div class="exam-body">
+      <div class="exam-pane exam-pane--q" data-exam-q></div>
+      <div class="exam-pane exam-pane--a" data-exam-a></div>
+    </div>
+  </div>
+
+  <!-- ============ REVIEW ============ -->
+  <div class="review-screen" id="reviewScreen" role="dialog" aria-modal="true" aria-label="模擬試檢討">
+    <div class="review-wrap" data-review></div>
+  </div>
+
+  <script src="assets/js/data.js?v=20261204"></script>
+  <script src="assets/js/questions.js?v=20261204"></script>
+  <script src="assets/js/app.js?v=20261204"></script>
+  <script src="assets/js/mock.js?v=20261204"></script>
+</body>
+</html>

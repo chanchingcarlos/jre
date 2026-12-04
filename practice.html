@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JRE 題庫操練：15 條中文政策題、8 個英文個案、語文快測、政策詞卡。可篩選、收藏、看大綱及計時作答。">
+  <title>題庫操練 · JRE 備試室</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261204">
+  <script>try{var s=JSON.parse(localStorage.getItem("jre2026.state.v1")||"{}");if(s.theme==="dark"||(!s.theme&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+</head>
+<body data-page="practice">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <div id="site-shell"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow eyebrow--light">Practice library</span>
+        <h1>唔好只讀，<br>要開口、落筆、計時。</h1>
+        <p class="lede">這裡有 15 條中文政策題、8 個英文個案、43 條語文快測及 30 張政策詞卡。每條題目都有答題大綱、關鍵詞及常見陷阱，但大綱只是起點，不是標準答案。</p>
+        <div class="meta-row">
+          <span class="chip">15 中文題</span>
+          <span class="chip">8 英文個案</span>
+          <span class="chip">43 語文題</span>
+          <span class="chip">30 詞卡</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="tabs" role="tablist" aria-label="操練類型">
+          <button class="tab-btn is-active" data-tab="zh" role="tab" aria-selected="true">中文題庫</button>
+          <button class="tab-btn" data-tab="en" role="tab" aria-selected="false">English cases</button>
+          <button class="tab-btn" data-tab="quiz" role="tab" aria-selected="false">語文快測</button>
+          <button class="tab-btn" data-tab="cards" role="tab" aria-selected="false">政策詞卡</button>
+        </div>
+
+        <div class="tab-panel is-active" data-panel="zh" id="zh">
+          <h2 class="sr-only">中文政策題庫</h2>
+          <div class="grid practice-howto">
+            <div class="card" style="padding:16px"><span class="tag">How to use</span><p class="small" style="margin:5px 0 0"><b>先寫 8 分鐘大綱</b><br>不要直接看答案。先定立場、三個分論點、兩個建議。</p></div>
+            <div class="card" style="padding:16px"><span class="tag">Then</span><p class="small" style="margin:5px 0 0"><b>計時寫全文</b><br>用 80 分鐘，強迫自己在 10 分鐘內定立場。</p></div>
+            <div class="card" style="padding:16px"><span class="tag">Finally</span><p class="small" style="margin:5px 0 0"><b>對照大綱，不是抄</b><br>比較你的取捨和建議，找出少了哪一層。</p></div>
+          </div>
+
+          <div class="row row--between" style="margin-bottom:12px">
+            <div class="filters" data-zh-filters style="margin:0"></div>
+            <span class="small muted" data-zh-count></span>
+          </div>
+          <div class="row" style="margin-bottom:18px">
+            <input class="search-input" type="search" placeholder="搜尋議題、關鍵詞…" data-zh-search aria-label="搜尋中文題目" style="max-width:340px">
+            <button class="filter-btn" data-bookmark-filter="zh">只顯示收藏</button>
+          </div>
+          <div class="prompt-grid" data-zh-list></div>
+        </div>
+
+        <div class="tab-panel" data-panel="en" id="en">
+          <h2 class="sr-only">English case library</h2>
+          <div class="callout callout--info" style="margin-bottom:20px">
+            <span class="callout__label">Before you start</span>
+            英文個案附有虛構城市及資料包。練習時先用 10 分鐘掃描任務及資料，再用 75–80 分鐘寫作。完整 data file 可在模擬考試模式中查看。
+          </div>
+          <div class="row row--between" style="margin-bottom:12px">
+            <div class="filters" data-en-filters style="margin:0"></div>
+            <span class="small muted" data-en-count></span>
+          </div>
+          <div class="row" style="margin-bottom:18px">
+            <input class="search-input" type="search" placeholder="Search cases, themes…" data-en-search aria-label="Search English cases" style="max-width:340px">
+            <button class="filter-btn" data-bookmark-filter="en">只顯示收藏</button>
+          </div>
+          <div class="prompt-grid" data-en-list></div>
+        </div>
+
+        <div class="tab-panel" data-panel="quiz" id="quiz">
+          <h2 class="sr-only">語文快測</h2>
+          <div class="split quiz-layout">
+            <div>
+              <div class="tabs" style="margin-bottom:18px">
+                <button class="tab-btn is-active" data-quiz-type="zh">中文語文 · 20 題</button>
+                <button class="tab-btn" data-quiz-type="en">English usage · 23 題</button>
+              </div>
+              <div id="quizMount" class="quiz-shell"></div>
+            </div>
+            <aside>
+              <div class="card">
+                <span class="tag">Why this matters</span>
+                <h3 class="card-title">語文分不是「印象分」</h3>
+                <p class="small muted">JRE 不是純語文考試，但語文錯誤會直接影響閱讀與可信度。中文卷尤其容易因口語、成語誤用、主語殘缺而失分。</p>
+                <ul class="arrow-list">
+                  <li>每題都有解釋，答錯要看為什麼。</li>
+                  <li>做完記錄分數，兩星期後再做一次。</li>
+                  <li>不要背答案，要認得「錯在哪裡」。</li>
+                </ul>
+              </div>
+              <div class="card" style="margin-top:12px;background:var(--surface)">
+                <span class="tag">Best score</span>
+                <div style="font-family:var(--serif);font-size:2.4rem;line-height:1.1;margin-top:4px" data-quiz-best>—</div>
+                <p class="small muted" style="margin:4px 0 0">你的最高分（所有語文快測）</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="cards" id="cards">
+          <div class="row row--between" style="margin-bottom:16px">
+            <div><span class="tag">Policy vocabulary</span><h2 style="margin:4px 0 0;font-size:1.7rem">政策詞卡</h2></div>
+            <div class="row"><span class="chip chip--jade" data-flash-known>0 / 30 已掌握</span><button class="filter-btn" data-flash-shuffle>隨機洗牌</button></div>
+          </div>
+          <p class="muted" style="max-width:62ch">點擊卡片翻面。先自己想一次中英文及用法，再翻開對答案。標記「已掌握」的卡片會記錄在你的進度中。</p>
+          <div class="flash-stage" style="margin-top:22px">
+            <button class="flashcard" data-flashcard aria-label="政策詞卡，點擊翻面">
+              <div class="flash-face">
+                <span class="tag" data-flash-tag>政策詞彙</span>
+                <b data-flash-front>載入中…</b>
+                <p data-flash-hint>點擊翻面</p>
+                <span class="hint">Tap to flip</span>
+              </div>
+              <div class="flash-face flash-face--back">
+                <span class="tag" style="color:#e8a58f" data-flash-tag-back>English</span>
+                <b data-flash-back>—</b>
+                <p data-flash-note>—</p>
+                <span class="hint">Tap to flip back</span>
+              </div>
+            </button>
+          </div>
+          <div class="flash-controls">
+            <button class="btn btn--ghost btn--sm" data-flash-prev>← 上一張</button>
+            <span class="flash-count" data-flash-count>1 / 30</span>
+            <button class="btn btn--ghost btn--sm" data-flash-next>下一張 →</button>
+          </div>
+          <div class="row" style="justify-content:center;margin-top:16px">
+            <button class="btn btn--ghost" data-flash-mark="0">仍未掌握</button>
+            <button class="btn btn--accent" data-flash-mark="1">已掌握 ✓</button>
+          </div>
+          <div class="callout callout--success" style="max-width:640px;margin:22px auto 0">
+            <span class="callout__label">用法</span>
+            寫中文卷時，嘗試把「持份者」、「執行落差」、「公共財政可持續性」等概念自然放進句子，而不是硬塞術語。詞彙是思考工具，不是裝飾。
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/data.js?v=20261204"></script>
+  <script src="assets/js/questions.js?v=20261204"></script>
+  <script src="assets/js/app.js?v=20261204"></script>
+  <script src="assets/js/practice.js?v=20261204"></script>
+</body>
+</html>

@@ -41,7 +41,8 @@ http://127.0.0.1:8765/
 - Data File 五步法
 - 六段文章骨架（Introduction → 2 Problems → 2 Recommendations → Conclusion）
 - 數據與圖表閱讀、`so what` 測試
-- Discussion paper / report / proposal / memo / email 模板
+- Discussion paper / report / proposal / memo / email / briefing note 模板
+- **六種文件格式完整範例**：每種格式一份全文示範、逐項批註、可複製骨架（`paper1.html#formats`）
 - 自評 rubric、句式庫、formal register 對照
 - 精神健康綜合中心範文及逐段拆解
 - 十大失分位、三題即場大綱練習
@@ -136,6 +137,7 @@ http://127.0.0.1:8765/
 │       ├── app.js          全站 shell、儲存、導航、搜尋、倒數、主題
 │       ├── home.js         首頁今日焦點及統計
 │       ├── guide.js        時間分配器
+│       ├── doc-examples.js 英文卷六種文件格式範例
 │       ├── paper2.js       政策議題簡報渲染
 │       ├── practice.js     題庫、quiz、flashcards
 │       ├── mock.js         模擬考試引擎
